@@ -1,0 +1,34 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="1-misal"/>
+        <attribute name="authors" value="8Jup2"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-19 04:39:41 "/>
+        <attribute name="created" value="OEp1cDI7RElHSVRBTF9VWjsyMDI2LTEyLTE5OyIwNDoxMDoxNyAiOzIzODA="/>
+        <attribute name="edited" value="OEp1cDI7RElHSVRBTF9VWjsyMDI2LTEyLTE5OyIwNDozOTo0MSAiOzE7MjQ5Ng=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="a, b, soz" type="String" array="False" size=""/>
+            <assign variable="soz" expression="&quot;awa&quot;"/>
+            <while expression="soz=&quot;awa&quot;">
+                <output expression="&quot;login kirit &quot;" newline="True"/>
+                <input variable="a"/>
+                <output expression="&quot;parol kirit &quot;" newline="True"/>
+                <input variable="b"/>
+                <if expression="a=&quot;eliza&quot; and b=&quot;2013&quot;">
+                    <then>
+                        <output expression="&quot;saytqa qosh kelipsiz&quot;" newline="True"/>
+                    </then>
+                    <else>
+                        <output expression="&quot;ya parol qate ya login qate&quot;" newline="True"/>
+                    </else>
+                </if>
+                <output expression="&quot;jane kirit&quot;" newline="True"/>
+                <input variable="soz"/>
+            </while>
+        </body>
+    </function>
+</flowgorithm>
